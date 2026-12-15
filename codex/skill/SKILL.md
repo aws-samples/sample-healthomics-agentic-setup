@@ -24,6 +24,7 @@ Load the appropriate reference file based on the task:
 - **VPC setup** → `references/vpc-setup.md`
 - **VPC configuration** → `references/healthomics-configuration.md`
 - **VPC connected runs** → `references/vpc-connected-workflow-runs.md`
+- **Per-task networking** → `references/per-task-networking.md`
 - **Regional capabilities** → `references/regional-capabilities.md`
 
 ## Onboarding

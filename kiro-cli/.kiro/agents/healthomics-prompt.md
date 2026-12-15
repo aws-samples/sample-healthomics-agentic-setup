@@ -19,6 +19,7 @@ When performing tasks related to the following scenarios, load the appropriate s
 - Setting up VPC infrastructure for HealthOmics workflows → load `steering/vpc-setup.md`
 - Managing HealthOmics VPC configurations (creating, listing, getting, or deleting) → load `steering/healthomics-configuration.md`
 - Running workflows with VPC connectivity, public internet access, or cross-region access → load `steering/vpc-connected-workflow-runs.md`
+- Setting the network for individual tasks of a VPC run with the omicsConfigurationName and omicsNetworkingMode task directives, or granting omics:UseConfiguration → load `steering/per-task-networking.md`
 - Understanding regional feature availability, GPU instance limitations, or troubleshooting region-specific errors → load `steering/regional-capabilities.md`
 
 ## Onboarding

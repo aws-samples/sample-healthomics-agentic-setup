@@ -32,6 +32,7 @@
     "skill://steering/vpc-setup.md",
     "skill://steering/healthomics-configuration.md",
     "skill://steering/vpc-connected-workflow-runs.md",
+    "skill://steering/per-task-networking.md",
     "skill://steering/regional-capabilities.md"
   ],
   "mcpServers": {
